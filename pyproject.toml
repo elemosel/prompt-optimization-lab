@@ -1,0 +1,36 @@
+[project]
+name = "prompt-optimization-lab"
+version = "0.1.0"
+description = "OPRO and ProTeGi on the CLAUDETTE ToS course data (IN2106 Legal NLP Lab)"
+requires-python = ">=3.13"
+dependencies = [
+    "openai",
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "python-dotenv",
+    "ipykernel",
+    "nbconvert",
+    "nbformat",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/polab"]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*.py" = ["E501"]
