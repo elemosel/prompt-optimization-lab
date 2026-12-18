@@ -10,4 +10,6 @@ cache/
 results/
 runs/
 documentation/
-scripts/
+scripts/*
+!scripts/run_experiment.py
+!scripts/run_eval.py
